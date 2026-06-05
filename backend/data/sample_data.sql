@@ -1,0 +1,6 @@
+INSERT INTO properties
+(title, company_name, location, address, rent_price, bedrooms, bathrooms, parking, pet_policy, amenities, description, image_url, source_url, availability, last_updated)
+VALUES
+('Downtown 1 Bedroom Apartment', 'Mainstreet Equity', 'Downtown Regina', '123 Broad Street, Regina, SK', 1150, 1, 1, 'Street parking available', 'Cats allowed', 'Laundry, Balcony, Secure Entry', 'Sample listing from Mainstreet-style source.', 'https://via.placeholder.com/600x400?text=Mainstreet+Listing', 'https://www.mainst.biz', 'Available', '2026-05-18'),
+('2 Bedroom Apartment Near University', 'Avenue Living', 'South Regina', '45 University Park Drive, Regina, SK', 1400, 2, 1, 'Parking included', 'No pets', 'Heat Included, Laundry, Parking', 'Sample listing from Avenue Living-style source.', 'https://via.placeholder.com/600x400?text=Avenue+Living+Listing', 'https://www.avenueliving.ca', 'Available', '2026-05-18'),
+('Modern 2 Bedroom Suite', 'Avana Living', 'East Regina', '88 Park Road, Regina, SK', 1650, 2, 2, 'Surface parking', 'Pets allowed', 'Dishwasher, In-suite Laundry, Balcony', 'Sample listing from Avana Living-style source.', 'https://via.placeholder.com/600x400?text=Avana+Living+Listing', 'https://avanaliving.ca', 'Available', '2026-05-18');
